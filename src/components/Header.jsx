@@ -3,7 +3,7 @@ import logo from "../images/Logo.png";
 function Header() {
     return (
         <>
-            <div className="flex justify-around p-10 bg-[#043873]">
+            <div className="flex justify-between p-10 bg-[#043873] cont">
                 <img src={logo} alt="Logo" className="text-white" />
                 <div className="flex gap-10">
                     <div className="flex">
